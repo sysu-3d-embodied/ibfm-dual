@@ -1,0 +1,16 @@
+{
+  "benchmark_sha256": "96aa5553e991c7244517101216f095d8640e8c186d2b4ed5e998f55f9b7c52df",
+  "case": "run0_005",
+  "condition": "bilateral",
+  "staging_radius_m": 1.0,
+  "dwell_s": 0.2,
+  "goal_xy_tolerance_m": 0.2,
+  "precise_staging": true,
+  "trim_stance": true,
+  "capture_stance": false,
+  "close_grounded_placement": false,
+  "recovered_formation_weight": 0.1,
+  "wait_on_failed_support": false,
+  "restart_transport_frame": true,
+  "settle_after_alignment": false
+}

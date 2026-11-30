@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "tag": "v26-sim-20261130",
+  "files": {
+    "sim/controller/assets/g1/head_link.STL": {
+      "size": 337584,
+      "sha256": "d297328b3569fc85074355e76cba6c889d19de5361224bcd3c5b8ce82e13b9b6"
+    },
+    "sim/controller/assets/g1/left_ankle_pitch_link.STL": {
+      "size": 71184,
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d"
+    },
+    "sim/controller/assets/g1/left_ankle_roll_link.STL": {
+      "size": 653384,
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f"
+    },
+    "sim/controller/assets/g1/left_elbow_link.STL": {
+      "size": 88784,
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3"
+    },
+    "sim/controller/assets/g1/left_hip_pitch_link.STL": {
+      "size": 181684,
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4"
+    },
+    "sim/controller/assets/g1/left_hip_roll_link.STL": {
+      "size": 192184,
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf"
+    },
+    "sim/controller/assets/g1/left_hip_yaw_link.STL": {
+      "size": 296284,
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b"
+    },
+    "sim/controller/assets/g1/left_knee_link.STL": {
+      "size": 854884,
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477"
+    },
+    "sim/controller/assets/g1/left_rubber_hand.STL": {
+      "size": 2287484,
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe"
+    },
+    "sim/controller/assets/g1/left_shoulder_pitch_link.STL": {
+      "size": 176784,
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52"
+    },
+    "sim/controller/assets/g1/left_shoulder_roll_link.STL": {
+      "size": 400284,
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88"
+    },
+    "sim/controller/assets/g1/left_shoulder_yaw_link.STL": {
+      "size": 249184,
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e"
+    },
+    "sim/controller/assets/g1/left_wrist_pitch_link.STL": {
+      "size": 85984,
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9"
+    },
+    "sim/controller/assets/g1/left_wrist_roll_link.STL": {
+      "size": 356184,
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c"
+    },
+    "sim/controller/assets/g1/left_wrist_yaw_link.STL": {
+      "size": 318684,
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b"
+    },
+    "sim/controller/assets/g1/logo_link.STL": {
+      "size": 243384,
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b"
+    },
+    "sim/controller/assets/g1/pelvis.STL": {
+      "size": 1060884,
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31"
+    },
+    "sim/controller/assets/g1/pelvis_contour_link.STL": {
+      "size": 1805184,
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420"
+    },
+    "sim/controller/assets/g1/right_ankle_pitch_link.STL": {
+      "size": 71184,
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9"
+    },
+    "sim/controller/assets/g1/right_ankle_roll_link.STL": {
+      "size": 653784,
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5"
+    },
+    "sim/controller/assets/g1/right_elbow_link.STL": {
+      "size": 88784,
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab"
+    },
+    "sim/controller/assets/g1/right_hip_pitch_link.STL": {
+      "size": 181284,
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6"
+    },
+    "sim/controller/assets/g1/right_hip_roll_link.STL": {
+      "size": 192684,
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6"
+    },
+    "sim/controller/assets/g1/right_hip_yaw_link.STL": {
+      "size": 296284,
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668"
+    },
+    "sim/controller/assets/g1/right_knee_link.STL": {
+      "size": 852284,
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8"
+    },
+    "sim/controller/assets/g1/right_rubber_hand.STL": {
+      "size": 2192684,
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67"
+    },
+    "sim/controller/assets/g1/right_shoulder_pitch_link.STL": {
+      "size": 176784,
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02"
+    },
+    "sim/controller/assets/g1/right_shoulder_roll_link.STL": {
+      "size": 401884,
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81"
+    },
+    "sim/controller/assets/g1/right_shoulder_yaw_link.STL": {
+      "size": 249984,
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5"
+    },
+    "sim/controller/assets/g1/right_wrist_pitch_link.STL": {
+      "size": 79584,
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477"
+    },
+    "sim/controller/assets/g1/right_wrist_roll_link.STL": {
+      "size": 356084,
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f"
+    },
+    "sim/controller/assets/g1/right_wrist_yaw_link.STL": {
+      "size": 341484,
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6"
+    },
+    "sim/controller/assets/g1/torso_link.STL": {
+      "size": 2232984,
+      "sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0"
+    },
+    "sim/controller/assets/g1/waist_roll_link.STL": {
+      "size": 24184,
+      "sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df"
+    },
+    "sim/controller/assets/g1/waist_support_link.STL": {
+      "size": 150484,
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a"
+    },
+    "sim/controller/assets/g1/waist_yaw_link.STL": {
+      "size": 336284,
+      "sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb"
+    },
+    "sim/controller/assets/revo2/left/left_base_link.STL": {
+      "size": 2368784,
+      "sha256": "340401f796bbac762cf85d53e6db4be02cce2f06b66fcf8d6ecb5ba883f06afd"
+    },
+    "sim/controller/assets/revo2/left/left_base_visual_link.STL": {
+      "size": 252684,
+      "sha256": "d9d2558da8369d2f0993e46eed3d1e2a11b4927ab2b8c1731d460b72fea04e9e"
+    },
+    "sim/controller/assets/revo2/left/left_index_distal_link.STL": {
+      "size": 408284,
+      "sha256": "634d5c569628c3c2dbc92932065748ed830fb17ccf933959a5834b2759ab8acd"
+    },
+    "sim/controller/assets/revo2/left/left_index_proximal_link.STL": {
+      "size": 339884,
+      "sha256": "1fed32c1a8451282b314579eed3903a288a62524dc7d8b08464fb559261bb580"
+    },
+    "sim/controller/assets/revo2/left/left_index_touch_link.STL": {
+      "size": 99984,
+      "sha256": "821249c18a0cf66c87aa4029de1f0ce532f03e7a173c951a5121f2df3b301b52"
+    },
+    "sim/controller/assets/revo2/left/left_middle_distal_link.STL": {
+      "size": 406584,
+      "sha256": "e0ff6f648bbb7712bbc7f06bacdd3a574cac2e1bc2398383b57da2d76c88932a"
+    },
+    "sim/controller/assets/revo2/left/left_middle_proximal_link.STL": {
+      "size": 334284,
+      "sha256": "50122ebf6e75698ba2c469efd58e07ad3f82b1a002728cd15802f1c435d54c0c"
+    },
+    "sim/controller/assets/revo2/left/left_middle_touch_link.STL": {
+      "size": 69884,
+      "sha256": "c91b30341a816ac079ec1268c8427ca3a010356002a30b6847b2853a0edf1e6b"
+    },
+    "sim/controller/assets/revo2/left/left_pinky_distal_link.STL": {
+      "size": 554484,
+      "sha256": "d52822897dcc0de60fff7f2652a7d12a342b47905eff7555eaabcc1bcfcaeac4"
+    },
+    "sim/controller/assets/revo2/left/left_pinky_proximal_link.STL": {
+      "size": 346784,
+      "sha256": "9f1408568638fbbec4cf32507d4b233fbd8cdb9c862e07cc7da6cd826497caa6"
+    },
+    "sim/controller/assets/revo2/left/left_pinky_touch_link.STL": {
+      "size": 68584,
+      "sha256": "850ad4ad9daf4188aa17f96588fe5541fb0c70be10d714930b3cb816748258a0"
+    },
+    "sim/controller/assets/revo2/left/left_ring_distal_link.STL": {
+      "size": 529784,
+      "sha256": "c59b62ef04c9cb436f6a6bac5ae9be985eca0d538bc58380c40c00d16079d580"
+    },
+    "sim/controller/assets/revo2/left/left_ring_proximal_link.STL": {
+      "size": 281184,
+      "sha256": "77220c07d5bbc119cb828af89f35cb4cef755bbc98a1cae2dda846268ff59501"
+    },
+    "sim/controller/assets/revo2/left/left_ring_touch_link.STL": {
+      "size": 71584,
+      "sha256": "c2fb7d2c4fb0df91209ab7158d5f17ab59a7aa56522a9e91a3c3884a35ac6ae0"
+    },
+    "sim/controller/assets/revo2/left/left_thumb_distal_link.STL": {
+      "size": 96284,
+      "sha256": "99300669452dc8e34d5f62caf31c9c769077af45e0127511cd0c56967fe691a6"
+    },
+    "sim/controller/assets/revo2/left/left_thumb_metacarpal_link.STL": {
+      "size": 290384,
+      "sha256": "415a75193e7773572b0df8a80fa4e1d187a67901a5ff381a89ee5b7df64735ea"
+    },
+    "sim/controller/assets/revo2/left/left_thumb_proximal_link.STL": {
+      "size": 620384,
+      "sha256": "ccffe779ed683ec5c2f24e3776c11a127e341743142ddd8f275bfded76938da8"
+    },
+    "sim/controller/assets/revo2/left/left_thumb_proximal_visual_link.STL": {
+      "size": 771684,
+      "sha256": "bcd5279fb8a4d8ba4b06b3d302caa567fde9add81b057943cc6a445abb9e27b5"
+    },
+    "sim/controller/assets/revo2/left/left_thumb_touch_link.STL": {
+      "size": 125084,
+      "sha256": "e31a6aa8faf2be8a6bfc3f222ebe7cf59fb5266487d1d98b86a55a7a2524fc20"
+    },
+    "sim/controller/assets/revo2/right/right_base_link.STL": {
+      "size": 2364184,
+      "sha256": "2754b59a9132a04a28cf5725d5478599218c9f7dd4b2e13329147e824211ec44"
+    },
+    "sim/controller/assets/revo2/right/right_base_visual_link.STL": {
+      "size": 130584,
+      "sha256": "7357830cda11d9749adc1e796aa0e493f8001ac2c21815d40fdc1406a3b3457c"
+    },
+    "sim/controller/assets/revo2/right/right_index_distal_link.STL": {
+      "size": 411284,
+      "sha256": "44d4b12f55e85baf77685443aa1f38ae521130a58f0b742920f2a99abc1a1efb"
+    },
+    "sim/controller/assets/revo2/right/right_index_proximal_link.STL": {
+      "size": 339884,
+      "sha256": "94fdff414f1c29940495d1f0264a50621340cfc30f9b5365b3490d39ae367f2f"
+    },
+    "sim/controller/assets/revo2/right/right_index_touch_link.STL": {
+      "size": 99984,
+      "sha256": "a7f7b054539a858173b3e002be2df5ebc60a3e3d8bdf38e32f490a1475809251"
+    },
+    "sim/controller/assets/revo2/right/right_middle_distal_link.STL": {
+      "size": 408584,
+      "sha256": "8f11ee9addab1a1eab40fd765c21389e6f98397166ae5899dc83ddf66f871b3b"
+    },
+    "sim/controller/assets/revo2/right/right_middle_proximal_link.STL": {
+      "size": 333384,
+      "sha256": "56d9f019bad093daf93a736596ab4e7d9b17fb3c79e2be4181d909958cf76a37"
+    },
+    "sim/controller/assets/revo2/right/right_middle_touch_link.STL": {
+      "size": 69884,
+      "sha256": "1fdd83c56c7eccb38b1af2d75742f1681d6a4dff93e9f15a37173e22117fecf0"
+    },
+    "sim/controller/assets/revo2/right/right_pinky_distal_link.STL": {
+      "size": 554084,
+      "sha256": "14c25fb57059978594ea518860522ae401e3a3602d6a39297c52807620e30bac"
+    },
+    "sim/controller/assets/revo2/right/right_pinky_proximal_link.STL": {
+      "size": 343284,
+      "sha256": "1a4ba525880efd4da2bcdfd5d2d69a684a02f8c7c01f8e185adf23f47469d0f4"
+    },
+    "sim/controller/assets/revo2/right/right_pinky_touch_link.STL": {
+      "size": 68584,
+      "sha256": "96ed796046634fead6ac789be979e3b013c3a6d32ba866a31ea92f7c3ebf19ee"
+    },
+    "sim/controller/assets/revo2/right/right_ring_distal_link.STL": {
+      "size": 529684,
+      "sha256": "40acf67de96d432bbbc0a3eda7bbb292cbd2ea0c5f0c78a9b299cf360f3a9f07"
+    },
+    "sim/controller/assets/revo2/right/right_ring_proximal_link.STL": {
+      "size": 281484,
+      "sha256": "89c64252e891bc91567241b74de18d986e20e4e57d74cd10289d7171f6c57dc6"
+    },
+    "sim/controller/assets/revo2/right/right_ring_touch_link.STL": {
+      "size": 71584,
+      "sha256": "f9c0ac36994b014d25b7d5c292cbd39192e5146c8961ded1e8a9702e2d4e62c2"
+    },
+    "sim/controller/assets/revo2/right/right_thumb_distal_link.STL": {
+      "size": 95834,
+      "sha256": "f489da4e47935510ffba42016052318f123ef07360fdbbfaadcb0f7d8ddbe28f"
+    },
+    "sim/controller/assets/revo2/right/right_thumb_metacarpal_link.STL": {
+      "size": 289584,
+      "sha256": "15464fa122dddc49a56462898777e9e407f22b81abb03d10aba0d95f8fefc83a"
+    },
+    "sim/controller/assets/revo2/right/right_thumb_proximal_link.STL": {
+      "size": 620984,
+      "sha256": "17d6f8575ffdc49fd0c8a4525650180a6806ee3fc0a6485f0610040010aeed34"
+    },
+    "sim/controller/assets/revo2/right/right_thumb_proximal_visual_link.STL": {
+      "size": 735284,
+      "sha256": "0c415499f0b28609062d1364cd2500cd801a5f4e6a8a2083ae82b8a870404495"
+    },
+    "sim/controller/assets/revo2/right/right_thumb_touch_link.STL": {
+      "size": 123084,
+      "sha256": "184c29c27b46ea21df210a13af795c49569fcc1b36cd8b8ebe5aa66b4a0f5612"
+    },
+    "sim/controller/clearance_eval.pt": {
+      "size": 273946,
+      "sha256": "36b2b7b7f4e0dec8cb2e4f337939c6e913e6502ef7acef65688c4744dc924156"
+    },
+    "sim/controller/palm_bank_normals.npz": {
+      "size": 1509197,
+      "sha256": "987648333d3a628f2a7c898843a74074b23ae58675a6ca6730c6df55e912c3e2"
+    },
+    "sim/controller/palm_reward_bank.npz": {
+      "size": 7543228,
+      "sha256": "1dc743fcbc7efc9a97c8588961968b5ed31462bfa92298c1ef496b5a94918a2b"
+    },
+    "sim/controller/placement_guide_real_lower_legacy_hold.pt": {
+      "size": 763007,
+      "sha256": "5d3c0a72b3823f0b2d13da7d2d5578c43e8ba761641b5d8af571986e80290b37"
+    },
+    "sim/controller/release_bank_masked_20261019.pt": {
+      "size": 97885214,
+      "sha256": "b447be4f7804f655b7e64bb90abfedfad5fbd849f2817fb51e99dfb0a39e9570"
+    },
+    "sim/controller/replay_bank_67974_90655a91.pt": {
+      "size": 233098459,
+      "sha256": "46497604e627ba01c5a3725cf30af0e4bfab87e2d85c2c474c7b81ff23b6a675"
+    }
+  },
+  "downloads": [
+    {
+      "name": "v26-simulation-resources.tar.gz",
+      "size": 326427882,
+      "sha256": "c225545b79f1262433e8133480f6769051169a3679d510aadeebf510821dd8ac",
+      "kind": "resources"
+    },
+    {
+      "name": "model.safetensors.part-000",
+      "size": 1700000000,
+      "sha256": "567aba5f5a26377ed7bd16932346fe313ec524b7680a71dd1dc34a297761da6a",
+      "kind": "checkpoint_part",
+      "upstream_url": "https://media.githubusercontent.com/media/Roboparty/I-BFM-Code/61992a090f9f5425424d11d9cb562a04b7bbd054/checkpoints/ibfm-166m/model/model.safetensors.part-000"
+    },
+    {
+      "name": "model.safetensors.part-001",
+      "size": 1699326624,
+      "sha256": "eb31133c466e352d1d57cec908376b957772dea92ef42efc12cb4667c6138c3c",
+      "kind": "checkpoint_part",
+      "upstream_url": "https://media.githubusercontent.com/media/Roboparty/I-BFM-Code/61992a090f9f5425424d11d9cb562a04b7bbd054/checkpoints/ibfm-166m/model/model.safetensors.part-001"
+    }
+  ],
+  "checkpoint": {
+    "path": "repo/checkpoints/ibfm-166m/model/model.safetensors",
+    "size": 3399326624,
+    "sha256": "25b0d98c83f059289e97a3634cd04dd211dafb674c341e783fd86cb1ffd41cd9"
+  }
+}

@@ -1,9 +1,16 @@
-# 来源与许可
+# Third-party notices
 
-本仓库是基于 [Roboparty/I-BFM-Code](https://github.com/Roboparty/I-BFM-Code) 的双机器人实验扩展，非官方 I-BFM 发布仓库。
-官方源码通过 `repo/` Git 子模块保留，固定提交 `61992a090f9f5425424d11d9cb562a04b7bbd054`。
-保留上游 CC BY-NC 4.0 许可证，相关修改沿用此许可证。原始作者与论文引用见子模块 README。
+## I-BFM code and pretrained model
 
-模型权重、回放数据与 G1/Revo2 网格不随本仓库重新分发。
-G1/Revo2 资产由项目使用者提供，本次未确认资产包的单独再分发许可，所以仅提供本地导入工具。
-使用这些资源时应遵循各资源自身的许可和来源说明。
+- Source: https://github.com/Roboparty/I-BFM-Code
+- Pinned commit: `61992a090f9f5425424d11d9cb562a04b7bbd054`.
+- The upstream repository and existing project LICENSE use Creative Commons Attribution-NonCommercial 4.0 International. Preserve their license and attribution; this release does not grant additional commercial rights.
+- The two `model.safetensors.part-*` Release assets are byte-identical to the upstream pretrained checkpoint parts. They are assembled by the downloader without changing the weights. Runtime banks and placement references are derivatives used by the v26 inference controller; they are not the original training dataset.
+
+## Robot geometry
+
+The runtime XML describes Unitree G1 with Revo2 hands. Meshes were supplied with the project simulation asset bundle and are included here in the exact form needed by the archived v26 model. The retained source bundle did not include a separate standalone mesh license. Third-party robot designs, marks and assets remain subject to their owners' rights; the project code license should not be interpreted as granting broader rights to these assets. Contact the relevant rights holders for uses beyond this research reproduction.
+
+## Dependencies
+
+MuJoCo, PyTorch and the packages listed in `requirements-runtime.txt` are installed separately. Their respective licenses apply. This repository does not redistribute an installed Python environment.

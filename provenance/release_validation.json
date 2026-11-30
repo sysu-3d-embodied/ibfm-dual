@@ -1,0 +1,10 @@
+{
+  "case": "run0_013",
+  "current_final_error_m": 0.010370405575248858,
+  "archived_final_error_m": 0.010370405575248858,
+  "physics_match": true,
+  "time_s": 60.00000000001224,
+  "last_stage": "complete",
+  "phases_match": true,
+  "trajectory_max_abs_delta": 0.0
+}

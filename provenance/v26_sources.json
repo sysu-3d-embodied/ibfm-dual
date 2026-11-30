@@ -1,0 +1,151 @@
+{
+  "version": "v26",
+  "upstream_commit": "61992a090f9f5425424d11d9cb562a04b7bbd054",
+  "files": {
+    "controller/axial_motion.py": {
+      "source_sha256": "47a0b7b0b48e8e552804efaf63df42ffce5a799584f4430d0775bfe5a358558e",
+      "published_sha256": "47a0b7b0b48e8e552804efaf63df42ffce5a799584f4430d0775bfe5a358558e",
+      "path_only_edit": false
+    },
+    "base202_recovery.py": {
+      "source_sha256": "9c573b77897403a80e66d0641fd95755a766cb071bd8ed581cfcd909f7fa5b74",
+      "published_sha256": "9c573b77897403a80e66d0641fd95755a766cb071bd8ed581cfcd909f7fa5b74",
+      "path_only_edit": false
+    },
+    "benchmark.py": {
+      "source_sha256": "5cc9b1264df09ffc75e0c72401486d3e5d853674222c9e2b29d64f6974e10053",
+      "published_sha256": "6de037a1e467f282ce709712e9b8d2c3c8a99b66da863503121bb65cf1b14bda",
+      "path_only_edit": true
+    },
+    "controller/box_face.py": {
+      "source_sha256": "5efef6e708cb3e6468c2243ac0cc668a32f490fc0d50ec161705062bdbff8723",
+      "published_sha256": "5efef6e708cb3e6468c2243ac0cc668a32f490fc0d50ec161705062bdbff8723",
+      "path_only_edit": false
+    },
+    "controller/clearance_geometry.py": {
+      "source_sha256": "5c46cc35ec6db4ae899f99cabb91479a4b4a263aa2b52ebb88fdb735b5d1ea3d",
+      "published_sha256": "5c46cc35ec6db4ae899f99cabb91479a4b4a263aa2b52ebb88fdb735b5d1ea3d",
+      "path_only_edit": false
+    },
+    "controller/contact_retreat.py": {
+      "source_sha256": "f3779577d18d86fcd0e87b9f4ee0ff688e5cb409d99750784acf75c4bad56498",
+      "published_sha256": "f3779577d18d86fcd0e87b9f4ee0ff688e5cb409d99750784acf75c4bad56498",
+      "path_only_edit": false
+    },
+    "controller/cooperative_support.py": {
+      "source_sha256": "ea167dc0e991f44d321af4721cb239ce638943cbb4948fb769ac4d521bb29ea5",
+      "published_sha256": "7f0fdc7e7655f5f5a3f48c9a1c2cb2cee6c3f7f1081b2f1c43dc44b7312f6239",
+      "path_only_edit": false
+    },
+    "controller/coordinator.py": {
+      "source_sha256": "6712e68d3651f37cdbb57f9291618fb58fdd669363cc206d24c7fe375a80e938",
+      "published_sha256": "8f0c07948d22d1673206080770e23b89408f386e589b487ae7dfee07fea14483",
+      "path_only_edit": false
+    },
+    "controller/environment.py": {
+      "source_sha256": "5412de60197dd111ae07ca2265103dcbb5f7faa5ce9546ec23bd8c269a645239",
+      "published_sha256": "d4036e8dee7c5f35a604bf243ea3fe4f87810e79a45427bfdb6476c8e5517334",
+      "path_only_edit": true
+    },
+    "controller/goal_navigation.py": {
+      "source_sha256": "813b17f76273936e1490617e697b22f08995bff8c4d48450110b8fa66f976998",
+      "published_sha256": "4866e68c70831a162b9ea32145df6e9cf42d5061259ae83cf76f7943664a9439",
+      "path_only_edit": false
+    },
+    "controller/goal_steering.py": {
+      "source_sha256": "16de780b73e3a672223f4371b8e0884f9a188fed824393398e22b803e938d9ea",
+      "published_sha256": "16de780b73e3a672223f4371b8e0884f9a188fed824393398e22b803e938d9ea",
+      "path_only_edit": false
+    },
+    "controller/heading_control.py": {
+      "source_sha256": "f06ca4f1a20d8c8edc4f3502b3b7a018991cd3f8748dd5331c85a03b718aaf78",
+      "published_sha256": "f06ca4f1a20d8c8edc4f3502b3b7a018991cd3f8748dd5331c85a03b718aaf78",
+      "path_only_edit": false
+    },
+    "controller/mass_grasp.py": {
+      "source_sha256": "96234779cc05b877e3d92fc8aab328f3382abb76187cdf410391afa549ebc7db",
+      "published_sha256": "96234779cc05b877e3d92fc8aab328f3382abb76187cdf410391afa549ebc7db",
+      "path_only_edit": false
+    },
+    "controller/motion_constraints.py": {
+      "source_sha256": "efbade88203aaca5a44a073ecb26dcc9ac0d0f9b02f9e3f242155eb5d2e4ae5a",
+      "published_sha256": "efbade88203aaca5a44a073ecb26dcc9ac0d0f9b02f9e3f242155eb5d2e4ae5a",
+      "path_only_edit": false
+    },
+    "controller/official_hand_contact.py": {
+      "source_sha256": "2a48110c97a0f7f1d9ad2712de84c605f34cb72472d3ef67dac8ab18ea25f7e4",
+      "published_sha256": "d8a364c1380be36237cb89a3f87985f1eb9e5cae9f9a68f08be3299dca741ba6",
+      "path_only_edit": false
+    },
+    "controller/official_pickup.py": {
+      "source_sha256": "b142e533ce6711c008b77202ec6d08380282f9c3e9a70501b20532df5dbf68fd",
+      "published_sha256": "b142e533ce6711c008b77202ec6d08380282f9c3e9a70501b20532df5dbf68fd",
+      "path_only_edit": false
+    },
+    "controller/official_placement.py": {
+      "source_sha256": "fff3e20be55166e413e41d3f2f10e68e4c22b657c03cd2ccd5bd463c1628ec57",
+      "published_sha256": "70c5dbaa1455e7140add7c1a680895f00ee891869c836c1c399313be9fb1c153",
+      "path_only_edit": false
+    },
+    "controller/palm_control.py": {
+      "source_sha256": "b060459322c1d23d59dfa8b91d810e224141b7a3b1c486561fb4fbd1666330ca",
+      "published_sha256": "b060459322c1d23d59dfa8b91d810e224141b7a3b1c486561fb4fbd1666330ca",
+      "path_only_edit": false
+    },
+    "controller/path_tracking.py": {
+      "source_sha256": "87aed2e7cb8064af69f6e64059d8fb5c8d0a6649005298f46b9742cfed2f8d3a",
+      "published_sha256": "8c354a83bf9d05c6e0378ecaba8749b747d4a2b1e7b5e9f0b3e54fa82e211b5e",
+      "path_only_edit": false
+    },
+    "post_landing_stance.py": {
+      "source_sha256": "3a7401a623c46d1b496bcd913178e231bce9c4016fd1516fff94e7645bb13a26",
+      "published_sha256": "3a7401a623c46d1b496bcd913178e231bce9c4016fd1516fff94e7645bb13a26",
+      "path_only_edit": false
+    },
+    "controller/real_palm.py": {
+      "source_sha256": "5f1bdd433a222560600246431c8358ff38c58d7b1efac637aa6721d4868ad8fe",
+      "published_sha256": "5f1bdd433a222560600246431c8358ff38c58d7b1efac637aa6721d4868ad8fe",
+      "path_only_edit": false
+    },
+    "controller/release_control.py": {
+      "source_sha256": "0ccd0ac77fa4b35794b2ba80d13df00a63f7d9382499ed8981f67e2d6db75c13",
+      "published_sha256": "0ccd0ac77fa4b35794b2ba80d13df00a63f7d9382499ed8981f67e2d6db75c13",
+      "path_only_edit": false
+    },
+    "controller/revo2_grasp.py": {
+      "source_sha256": "a71a97ae0ac02bc2ad335c7d1c2a3e1038c6fc683fcfe0f5e6731ffffa0c839a",
+      "published_sha256": "a71a97ae0ac02bc2ad335c7d1c2a3e1038c6fc683fcfe0f5e6731ffffa0c839a",
+      "path_only_edit": false
+    },
+    "settled_box.py": {
+      "source_sha256": "9e05f56f570ad5cb062fe3b50c9426cc726a994108cbb36970fbbde329b39833",
+      "published_sha256": "9e05f56f570ad5cb062fe3b50c9426cc726a994108cbb36970fbbde329b39833",
+      "path_only_edit": false
+    },
+    "controller/settled_frame.py": {
+      "source_sha256": "f7fc1284b66884bf8d37065e494ee8fcfc291006b4a90f78221035dee69c1a60",
+      "published_sha256": "f7fc1284b66884bf8d37065e494ee8fcfc291006b4a90f78221035dee69c1a60",
+      "path_only_edit": false
+    },
+    "controller/speed_tracking.py": {
+      "source_sha256": "5a70dee9be25658c646e20346e2016744d4b2cb73052138a79c0f90b3905b5f0",
+      "published_sha256": "5a70dee9be25658c646e20346e2016744d4b2cb73052138a79c0f90b3905b5f0",
+      "path_only_edit": false
+    },
+    "controller/staged_coordinator.py": {
+      "source_sha256": "88343214974b27214aa3f862d2fed80fe732d768173b67e1350a9356adbc502d",
+      "published_sha256": "59c6a0df82665c52fe1a50e9b378c93e838499027c3b0e27a24834836213884c",
+      "path_only_edit": false
+    },
+    "transport_recovery.py": {
+      "source_sha256": "d2eb025098ef7547e5184bbe4336414c0b26217ea9fdcb9ea794b15e68b2930a",
+      "published_sha256": "d2eb025098ef7547e5184bbe4336414c0b26217ea9fdcb9ea794b15e68b2930a",
+      "path_only_edit": false
+    },
+    "trial_control.py": {
+      "source_sha256": "854336adc2886c88f5fc5964dc688b8d3c08fd43e6c57470229545a53a6a278b",
+      "published_sha256": "1cf64bd87bc84af6618c54da08f60a2a2565a6e21cd377aa12b413ce5027c39d",
+      "path_only_edit": false
+    }
+  }
+}

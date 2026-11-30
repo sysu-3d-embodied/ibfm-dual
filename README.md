@@ -1,90 +1,93 @@
-# ibfm-dual
+# I-BFM Dual: Paper-v26 Shared-Context Carrying
 
-基于 **I-BFM** 的双 G1 + Revo2 共享箱体搬运研究原型。两台机器人在同一个 MuJoCo 场景中，通过共享实时上下文、动态奖励潜变量推断及可选接触反馈执行动作。
+Two Unitree G1 robots carry one physical box using frozen I-BFM policies and a shared real-time context. This is the **PyTorch inference version**: PyTorch executes the original I-BFM checkpoint; MuJoCo advances the rigid-body/contact dynamics. This release preserves the **paper-v26 controller**, corresponding to **57.67% ± 5.13 percentage points (173/300)** on the archived nominal evaluation. It is not the later hand-deployment or speed-demonstration branch.
 
-**当前状态：仍在验证。** 最新 1.4 kg 速度跟随实验完成了速度序列，但速度精度、倾斜、队形与手部负载检查未全部通过。不能将阶段完成等同于稳定搬运成功。这里没有重新训练 I-BFM，也不包含真机控制程序。
+The repository includes the controller, MuJoCo simulation, exact 300 scene definitions, an installation script, and a video renderer. The pretrained checkpoint and runtime state banks are distributed as [Release assets](https://github.com/sysu-3d-embodied/ibfm-dual/releases/tag/v26-sim-20261130), with SHA-256 checksums. Inference does not require the original training dataset.
 
-## 整体方法
+## Install
 
-1. 读取两台机器人、共享箱体和真实接触信息，构造实时上下文 `c_t`。
-2. 生成共同箱子目标及各自身体、手部目标，分别计算 `r_k(s_n, c_t)`。
-3. 在符合原 I-BFM 格式的固定状态库上评分，聚合离线缓存的 `B(s_n)`，分别推断 `z_1`、`z_2`。
-4. 冻结策略 `pi(o_k, z_k)` 输出各自关节目标。
-5. 最新速度实验可加入倾斜驱动的手位、支撑力分配和有界手臂残差反馈。
-
-速度验证采用协调层 10 Hz、策略 50 Hz、物理与底层反馈 200 Hz。没有箱体焊接、根部位姿改写或直接向箱体加外力。目标支撑力有界不代表实际接触冲击力一定有界。
-
-## 仓库内容
-
-| 路径 | 用途 |
-| --- | --- |
-| `repo/` | 官方 I-BFM 子模块，固定到服务器验证过的提交 |
-| `dual_carry/environment.py` | 双机器人、共享物体与原模型观测接口 |
-| `dual_carry/coordinator.py` | 阶段状态机、目标、奖励、潜变量与转向混合 |
-| `dual_carry/level_speed_coordination.py` | 共同箱子速度目标与倾斜/支撑力纠偏 |
-| `dual_carry/speed_follow_probe.py` | A 变速、B 跟随，含同状态反事实检查 |
-| `dual_carry/standing_height_probe.py` | 单侧高度变化协同验证 |
-| `dual_carry/mission.py` | 完整搬运任务的实验入口 |
-| `dual_carry/sample_replay.py` / `build_replay_bank.py` | 官方回放抽样与 B 缓存 |
-| `dual_carry/render_*.py` | 保存轨迹的离线渲染 |
-| `docs/` | 复现说明、资源边界和版本来源 |
-
-## 获取源码
+Validated target: Linux x86-64, Python 3.10, NVIDIA CUDA GPU, PyTorch 2.8.0/cu128, MuJoCo 3.8.1. Use an NVIDIA driver compatible with CUDA 12.8. Headless video rendering uses EGL. Native Windows and CPU-only execution are not validated.
 
 ```bash
 GIT_LFS_SKIP_SMUDGE=1 git clone --recurse-submodules https://github.com/sysu-3d-embodied/ibfm-dual.git
 cd ibfm-dual
+bash setup.sh
 ```
 
-项目面向 Linux、Python 3.10、CUDA GPU 和 MuJoCo EGL。Windows 可查看代码，但上游符号链接与运行流程按 Linux 设计。
+`setup.sh` creates `.venv`, installs the pinned runtime dependencies, downloads approximately **3.73 GB** of assets, reconstructs the 3.40 GB checkpoint, and checks the files. Allow at least **20 GB of free disk space**, including the environment, downloaded parts and reconstructed checkpoint. Python 3.10 and Git must already be installed; set `PYTHON=/path/to/python3.10` if needed. The setup uses the official PyPI and PyTorch indexes.
 
-## 准备环境与资源
+Do not run a blanket `git lfs pull`: the upstream repository also references training resources that are unnecessary for this simulation. The supplied downloader fetches only the runtime assets. If downloads are interrupted, rerun `python tools/download_assets.py` inside the environment; partial downloads resume when the server supports ranges.
 
-详细步骤见 [复现指南](docs/SETUP.md)。需要分别准备：
-
-- 官方 I-BFM 环境、166.560M-step 检查点及配套 latent。
-- 项目使用的 G1/Revo2 资产包，在本地运行 `prepare_revo2.py` 导入。
-- 官方回放抽样生成的状态库。历史实验使用 `replay_bank_67974_90655a91.pt`，不会上传到 Git。
-
-有现成服务器环境时，可用 `IBFM_ROOT` 指向已有 I-BFM 根目录，用 `IBFM_PYTHON` 指向现有解释器。自定义代码和输出始终使用本仓库 `dual_carry/`，模型和官方源码从 `IBFM_ROOT/repo/ibfm` 读取。
-
-## 运行最新速度跟随实验
+## Run a full carry-and-place episode
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 bash dual_carry/run_speed_follow_pair.sh trial_001 --level-coordination
-bash dual_carry/render_speed_follow_pair.sh trial_001
+GPU_ID=0 bash run.sh --case run0_013 --render --output outputs/run0_013
 ```
 
-这会顺序运行实时速度组和冻结速度线索组，各自产生独立输出。新状态库可追加 `--state-bank 你的库文件.pt`，文件放在 `dual_carry/` 或使用绝对路径。
+The default episode runs **60 seconds of simulation**, including the period after the task finishes. `GPU_ID` selects a physical CUDA GPU; use a GPU available on your machine. Alternatively set `CUDA_VISIBLE_DEVICES` yourself and omit `GPU_ID`.
 
-不带 `--level-coordination` 可以运行修改前的速度验证路径。冻结组仍保留队形、共同箱子目标（启用新方案时）和物理耦合，并非完全无信息交流的基线。
+Outputs are written to `outputs/run0_013/run0_013_ours/`:
 
-速度序列：0.05、0.10、0.20、0.10、0 m/s，每档 6 秒，前 2 秒平滑过渡。**本验证不包含终点放置**。
+- `carry.mp4`: rendered complete episode.
+- `result.json`: terminal box error, success, timings, phase transitions and contact statistics.
+- `trajectory.npz`: recorded simulation times and full MuJoCo `qpos` states.
+- `diagnostics.json`: sampled coordination and contact diagnostics.
+- `case.json`, `config.json`, `model.mjb`, `model_overrides.npz`: scene and physics needed to inspect/re-render the rollout.
 
-## 其他入口
+Choose a new output directory for another run; existing trials are not overwritten. Each saved trial includes a compiled MuJoCo model of about 364 MB (hard-linked to the common model on the same filesystem).
+
+For a different archived scene:
 
 ```bash
-bash dual_carry/run_height_probe_pair.sh height_001
-bash dual_carry/render_height_probe_pair.sh height_001
-bash dual_carry/run_revo2.sh --tag carry_001 --box-mass 1.4
+GPU_ID=0 bash run.sh --case run1_024 --render --output outputs/run1_024
 ```
 
-`config.json` 保留现有完整任务的 5 kg 配置，速度/高度诊断显式覆盖为 1.4 kg。5 kg 稳定搬运尚未验证通过。
-`run_goal_carry.sh` 还需要本地放置参考库，见复现指南。最新倾斜反馈目前只接入速度验证，不会自动启用到完整任务。
-
-## 测试
-
-环境准备完成后：
+For a custom horizontal goal (meters, world frame):
 
 ```bash
-bash runtime.sh "${IBFM_PYTHON:-$PWD/.venv/bin/python}" -m unittest discover -s "$PWD/dual_carry" -p 'test_*.py'
-bash runtime.sh "${IBFM_PYTHON:-$PWD/.venv/bin/python}" "$PWD/dual_carry/test_level_speed_coordination.py"
+GPU_ID=0 bash run.sh --case run0_013 --goal 5 0 --render --output outputs/custom_goal
 ```
 
-若使用外部环境，把 `.venv/bin/python` 替换成解释器的绝对路径。
-单元测试检查符号、约束和接口，不能替代完整动力学验收。
+The custom goal changes the scene and is not an archived benchmark result. A two-second `--seconds 2` run is useful for installation checks but is not a complete task or a valid 60-second benchmark. `--width`, `--height`, and `--fps` control video rendering only.
 
-## 许可与引用
+## Controller and evaluation
 
-保留上游 CC BY-NC 4.0，见 [LICENSE](LICENSE) 和 [第三方来源](THIRD_PARTY_NOTICES.md)。
-官方模型说明与论文引用见 [I-BFM](https://github.com/Roboparty/I-BFM-Code)。本仓库保留官方网络接口，不把双方联合状态直接送入原后向映射。
+The shared context contains the two robots, the object and measured contacts. At 10 Hz, the coordinator updates compatible goals and rewards and infers separate latent commands from the fixed state bank and cached backward features. The frozen policy runs at 50 Hz; MuJoCo and low-level actuation run at 200 Hz. The released configuration retains the v26 support feedback, direction/speed coordination, placement logic and grounded-object recovery. It uses Revo2 geometry, open fingers, and no hand IK.
+
+The phase sequence is settling, approach, acquire, lift, transport, lower, release, complete; recovery can return a grounded dropped box to a new approach. Both robots act in the same dynamical world. Contact and lifting are simulated, not attached motion playback.
+
+The published nominal score is **only** the final-time criterion:
+
+\[
+\mathrm{success}=\mathbf{1}\left[\lVert p_{\mathrm{box}}(60)-p_{\mathrm{goal}}\rVert_2<0.20\;\mathrm{m}\right].
+\]
+
+The error is **3D**, evaluated at 60 seconds. An earlier visit to the target does not count. There is no four-hand contact-duration requirement in this score. An incomplete or numerically invalid rollout is unsuccessful. Three batches contain 100 scenes each: 59%, 52%, 62%; their mean is 57.67%, and their sample standard deviation (`ddof=1`) is 5.13 percentage points. Historical success is not a claim that every scene succeeds or that all hardware produces bit-identical trajectories.
+
+The default task uses a 0.6701064 × 0.3377126 × 0.3600858 m box of mass 2.5 kg. Effective settings come from `sim/base_config.json` plus the chosen `sim/cases.json` scene. The target transport speed is the archived value, 0.125 m/s. No control retuning is included in this publication.
+
+To run and summarize all archived scenes sequentially:
+
+```bash
+GPU_ID=0 .venv/bin/python tools/evaluate.py --output outputs/nominal
+```
+
+Completed result files are reused when resuming this command. The evaluator uses a separate process for each scene, matching the isolated archived trial setup; it is not an optimized large-scale training/evaluation service.
+
+## Repository layout
+
+| Path | Purpose |
+|---|---|
+| `sim/trial_control.py`, `sim/base202_recovery.py` | Exact v26 coordination and recovery entry points |
+| `sim/controller/` | Reward inference, support feedback, navigation, placement, robot environment |
+| `sim/cases.json` | The original 3 × 100 scene definitions |
+| `sim/simulate.py`, `sim/render.py` | Portable execution, scoring and rendering |
+| `repo/` | Pinned upstream I-BFM submodule (`61992a0`) |
+| `assets.json` | Runtime asset sizes and SHA-256 hashes |
+| `provenance/` | Frozen-source hashes and release validation information |
+
+Large experiment outputs, development branches, original training replay data, machine-specific environments and credentials are excluded. The small runtime banks remain necessary and are included in the Release assets. Cache/output directories are ignored by Git.
+
+## Attribution and license
+
+Based on [Roboparty/I-BFM-Code](https://github.com/Roboparty/I-BFM-Code), pinned at `61992a090f9f5425424d11d9cb562a04b7bbd054`. Preserve upstream attribution and the **CC BY-NC 4.0** license in `LICENSE`. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for checkpoint and robot-asset provenance. This package is for simulation research; it does not include a real-robot deployment or safety-validation stack.

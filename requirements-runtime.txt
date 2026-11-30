@@ -1,0 +1,25 @@
+# Runtime pins from the paper-v26 evaluation environment; Linux / Python 3.10.
+# PyTorch CUDA is installed separately by setup.sh.
+numpy==1.26.4
+mujoco==3.8.1
+dm-control==1.0.31
+gymnasium==1.1.1
+hydra-core==1.3.2
+pydantic==2.11.7
+tensordict==0.8.3
+safetensors==0.5.3
+joblib==1.5.1
+loguru==0.7.3
+rich==14.0.0
+easydict==1.13
+termcolor==3.1.0
+h5py==3.16.0
+POT==0.9.5
+torchrunx==0.3.4
+wandb==0.26.0
+scipy==1.15.3
+lxml==6.0.0
+PyYAML==6.0.2
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+mediapy==1.2.6
