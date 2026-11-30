@@ -18,6 +18,8 @@ bash setup.sh
 
 Do not run a blanket `git lfs pull`: the upstream repository also references training resources that are unnecessary for this simulation. The supplied downloader fetches only the runtime assets. If downloads are interrupted, rerun `python tools/download_assets.py` inside the environment; partial downloads resume when the server supports ranges.
 
+The package indexes can be overridden with `IBFM_PYPI_INDEX_URL` and `IBFM_TORCH_INDEX_URL` when the default servers are slow in your region. Use an index containing the same pinned versions. These options change package download sources only.
+
 ## Run a full carry-and-place episode
 
 ```bash

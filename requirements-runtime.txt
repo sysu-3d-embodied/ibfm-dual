@@ -23,3 +23,6 @@ PyYAML==6.0.2
 imageio==2.37.0
 imageio-ffmpeg==0.6.0
 mediapy==1.2.6
+# Imported by the upstream observation/reward helper dependency chain.
+numpy-stl==3.2.0
+open3d-cpu==0.19.0
