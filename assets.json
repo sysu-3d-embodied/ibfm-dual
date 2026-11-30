@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "tag": "v26-sim-20261130",
+  "tag": "v26-pytorch-20261130",
   "files": {
     "sim/controller/assets/g1/head_link.STL": {
       "size": 337584,

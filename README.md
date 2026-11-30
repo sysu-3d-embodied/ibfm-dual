@@ -2,7 +2,7 @@
 
 Two Unitree G1 robots carry one physical box using frozen I-BFM policies and a shared real-time context. This is the **PyTorch inference version**: PyTorch executes the original I-BFM checkpoint; MuJoCo advances the rigid-body/contact dynamics. This release preserves the **paper-v26 controller**, corresponding to **57.67% ± 5.13 percentage points (173/300)** on the archived nominal evaluation. It is not the later hand-deployment or speed-demonstration branch.
 
-The repository includes the controller, MuJoCo simulation, exact 300 scene definitions, an installation script, and a video renderer. The pretrained checkpoint and runtime state banks are distributed as [Release assets](https://github.com/sysu-3d-embodied/ibfm-dual/releases/tag/v26-sim-20261130), with SHA-256 checksums. Inference does not require the original training dataset.
+The repository includes the controller, MuJoCo simulation, exact 300 scene definitions, an installation script, and a video renderer. The pretrained checkpoint and runtime state banks are distributed as [Release assets](https://github.com/sysu-3d-embodied/ibfm-dual/releases/tag/v26-pytorch-20261130), with SHA-256 checksums. Inference does not require the original training dataset.
 
 ## Install
 
@@ -51,6 +51,8 @@ GPU_ID=0 bash run.sh --case run0_013 --goal 5 0 --render --output outputs/custom
 ```
 
 The custom goal changes the scene and is not an archived benchmark result. A two-second `--seconds 2` run is useful for installation checks but is not a complete task or a valid 60-second benchmark. `--width`, `--height`, and `--fps` control video rendering only.
+
+Release validation in an isolated environment completed the full `run0_013` episode and video export. The final 3D error was **0.0103704 m**, and the recorded trajectory matched the archived v26 rollout exactly. `pip check` passed. The validation record and resolved package versions are in `provenance/`.
 
 ## Controller and evaluation
 

@@ -6,5 +6,25 @@
   "time_s": 60.00000000001224,
   "last_stage": "complete",
   "phases_match": true,
-  "trajectory_max_abs_delta": 0.0
+  "trajectory_max_abs_delta": 0.0,
+  "clean_environment": {
+    "python_environment": "isolated venv installed by setup.sh",
+    "case": "run0_013",
+    "final_error_m": 0.010370405575248858,
+    "success_terminal20": true,
+    "time_s": 60.00000000001224,
+    "last_stage": "complete",
+    "trajectory_max_abs_delta_vs_archived": 0.0,
+    "torch": "2.8.0+cu128",
+    "mujoco": "3.8.1",
+    "numpy": "1.26.4",
+    "physical_gpu": 5
+  },
+  "installer_checks": [
+    "SHA-256 verification",
+    "checkpoint reconstruction",
+    "reinstallation",
+    "unexpected archive entry rejection",
+    "completed partial-download recovery"
+  ]
 }
